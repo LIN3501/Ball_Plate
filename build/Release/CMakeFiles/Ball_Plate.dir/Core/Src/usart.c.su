@@ -1,0 +1,4 @@
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/Core/Src/usart.c:32:6:MX_USART1_UART_Init	8	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/Core/Src/usart.c:61:6:MX_USART2_UART_Init	8	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/Core/Src/usart.c:89:6:HAL_UART_MspInit	40	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/Core/Src/usart.c:149:6:HAL_UART_MspDeInit	0	static

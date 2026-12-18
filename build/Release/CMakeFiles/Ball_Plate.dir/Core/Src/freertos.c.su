@@ -1,0 +1,4 @@
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/Core/Src/freertos.c:160:6:vAssertCalled	0	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/Core/Src/freertos.c:101:6:MX_FREERTOS_Init	16	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/Core/Src/freertos.c:171:6:vApplicationStackOverflowHook	0	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/Core/Src/freertos.c:182:6:vApplicationMallocFailedHook	0	static

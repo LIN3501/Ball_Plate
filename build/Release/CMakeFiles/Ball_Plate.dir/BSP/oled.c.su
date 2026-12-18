@@ -1,0 +1,7 @@
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/BSP/oled.c:44:13:OLED_SetPageCol	32	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/BSP/oled.c:33:13:OLED_WriteData	24	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/BSP/oled.c:54:6:OLED_Init	24	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/BSP/oled.c:81:6:OLED_Clear	8	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/BSP/oled.c:111:6:OLED_ShowString	176	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/BSP/oled.c:201:6:OLED_ShowChar	16	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/BSP/oled.c:210:6:OLED_ShowNum	48	static

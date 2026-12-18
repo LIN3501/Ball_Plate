@@ -1,0 +1,4 @@
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/App/Tasks/stepper_task.c:25:13:Stepper_PublishLinkState	8	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/App/Tasks/stepper_task.c:31:13:Stepper_FlushRx	24	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/App/Tasks/stepper_task.c:42:13:Stepper_WaitAck.constprop.isra	32	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/App/Tasks/stepper_task.c:68:6:StartStepperTask	16	static

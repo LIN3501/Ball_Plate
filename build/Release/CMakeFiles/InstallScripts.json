@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/build/Release/cmake_install.cmake",
+		"D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/build/Release/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

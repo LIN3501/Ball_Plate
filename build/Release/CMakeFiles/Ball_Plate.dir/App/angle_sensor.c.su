@@ -1,0 +1,7 @@
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/App/angle_sensor.c:26:8:AngleSensor_Init	8	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/App/angle_sensor.c:47:6:AngleSensor_Update	8	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/App/angle_sensor.c:69:13:AngleSensor_GetState	0	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/App/angle_sensor.c:74:9:AngleSensor_InitFailed	0	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/App/angle_sensor.c:79:6:AngleSensor_GetEuler	0	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/App/angle_sensor.c:95:9:AngleSensor_GetAccId	0	static
+D:/STM32CubeIDE/STM32CubeIDE Project/Ball_Plate/App/angle_sensor.c:100:9:AngleSensor_GetGyroId	0	static
